@@ -1,0 +1,10 @@
+First open the folder in VScode
+1. cd backend 
+2. open the new terminal in the vs code and do the same frontend
+After enter the Backend/Frontend project
+run command "npm install" in both Terminals
+
+
+after installing the packages run node server.js in (backend)
+
+for frontend run "npm start"
